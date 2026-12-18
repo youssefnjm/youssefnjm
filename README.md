@@ -20,14 +20,6 @@
   <img src="https://img.shields.io/badge/REST%20APIs-302b63?style=flat-square"/>
 </p>
 
-### ⚡ Featured
-
-**[ideaPulse](https://github.com/youssefnjm/ideaPulse)** · founders & investors share ideas, get AI ratings, chat live<br/>
-**[Tic-Tac-Toe](https://github.com/youssefnjm/Tic-Tac-Toe)** · real-time online multiplayer with matchmaking<br/>
-**[World Cup 2026](https://github.com/youssefnjm/world-cup-26-matches)** · React app with timezone-aware match schedules<br/>
-**[Inception](https://github.com/youssefnjm/42-inception)** · multi-container hosting stack with Docker<br/>
-**[ft_irc](https://github.com/youssefnjm/ft_irc_project)** · **[minishell](https://github.com/youssefnjm/minishell)** · **[cub3D](https://github.com/youssefnjm/cub3D)** · systems work in C/C++
-
 <p align="center">
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=youssefnjm&show_icons=true&hide_border=true&bg_color=0f0c29&title_color=A78BFA&icon_color=A78BFA&text_color=ffffff&hide_rank=true"/>
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssefnjm&layout=compact&hide_border=true&bg_color=0f0c29&title_color=A78BFA&text_color=ffffff"/>
